@@ -1,0 +1,158 @@
+/* ---------------------------------------------------
+   GLOBAL LAYOUT + THEME
+--------------------------------------------------- */
+:root {
+  --primary: #6366f1;
+  --primary-light: #818cf8;
+  --secondary: #10b981;
+  --secondary-light: #34d399;
+
+  --card-bg: #ffffff;
+  --card-border: #e5e7eb;
+  --text-dark: #374151;
+  --text-light: #6b7280;
+  --radius: 14px;
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  background: #f9fafb;
+  font-family: "Inter", sans-serif;
+  color: var(--text-dark);
+}
+
+/* ---------------------------------------------------
+   UNIVERSAL CHART CONTAINER
+--------------------------------------------------- */
+.chart-container {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--card-border);
+  transition: 0.25s ease;
+}
+
+.chart-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.12);
+}
+
+.chart-container h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 14px;
+}
+
+/* ---------------------------------------------------
+   CSV UPLOADER
+--------------------------------------------------- */
+.csv-upload {
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 2px dashed var(--primary-light);
+  background: #eef2ff;
+  cursor: pointer;
+  transition: 0.25s;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+.csv-upload:hover {
+  background: var(--primary-light);
+  color: white;
+  border-color: var(--primary);
+}
+
+/* ---------------------------------------------------
+   CARD (Per-Person Metrics wrapper)
+--------------------------------------------------- */
+
+.card-custom {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--card-border);
+  transition: 0.25s ease;
+}
+
+.card-custom:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------------------------------------------------
+   TABLE STYLING
+--------------------------------------------------- */
+.table-custom {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.table-custom th {
+  background: var(--primary);
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.table-custom td {
+  padding: 12px;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table-custom tr:hover {
+  background: #f3f4f6;
+}
+
+/* ---------------------------------------------------
+   SUMMARY CARD
+--------------------------------------------------- */
+.summary-card {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  padding: 22px;
+  border-radius: var(--radius);
+  color: white;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: 0.25s;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px) scale(1.02);
+}
+
+.summary-card p {
+  font-size: 2rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.summary-card h3 {
+  margin: 6px 0 0;
+  font-size: 1rem;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+/* ---------------------------------------------------
+   TOOLTIP OVERRIDE (optional)
+--------------------------------------------------- */
+.recharts-tooltip-wrapper {
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.recharts-default-tooltip {
+  background: #ffffff !important;
+  border: 1px solid var(--card-border) !important;
+  box-shadow: var(--shadow);
+  padding: 10px !important;
+  border-radius: var(--radius);
+}

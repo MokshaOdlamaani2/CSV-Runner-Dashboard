@@ -1,0 +1,94 @@
+/* globals.css */
+
+/* General body styling */
+body {
+  font-family: sans-serif;
+  color: #1f2937; /* gray-900 */
+  background: linear-gradient(to bottom right, #eef2ff, #ffffff, #dcfce7); /* light gradient */
+  margin: 0;
+  padding: 0;
+}
+
+/* Chart container */
+.chart-container {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(to right, #ffffff, #f9fafb, #ffffff);
+  margin-bottom: 1.5rem;
+}
+
+/* Table styling */
+.table-custom {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.table-custom th {
+  background: linear-gradient(to right, #bfdbfe, #eff6ff);
+  padding: 0.5rem 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.table-custom td {
+  padding: 0.5rem 1rem;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+/* Upload input */
+.csv-upload {
+  display: block;
+  width: 100%;
+  color: #374151; /* gray-700 */
+  border: 2px dashed #9ca3af; /* gray-400 */
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.csv-upload:hover {
+  border-color: #6366f1; /* indigo-500 */
+}
+
+.csv-upload:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.4); /* indigo ring */
+}
+
+/* Card styling */
+.card-custom {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+}
+
+/* Summary card layout */
+.summary-card {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  min-width: 150px;
+  text-align: center;
+}
+
+.summary-card h3 {
+  margin: 0.5rem 0 0;
+  font-size: 1.25rem;
+}
+
+.summary-card p {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+}
